@@ -1,8 +1,5 @@
 package Teste.Final.demo.CooperativeMagmentSystem.LoanRepayment;
 
-import Teste.Final.demo.CooperativeMagmentSystem.LoanApplication.LoanApplication;
-import Teste.Final.demo.CooperativeMagmentSystem.LoanApplication.LoanApplicationRepository;
-import Teste.Final.demo.CooperativeMagmentSystem.LoanApplication.LoanApplicationService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

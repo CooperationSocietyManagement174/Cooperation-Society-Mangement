@@ -1,6 +1,5 @@
 package Teste.Final.demo.CooperativeMagmentSystem.Attendance;
 
-import Teste.Final.demo.CooperativeMagmentSystem.Dividends.Dividend;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

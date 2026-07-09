@@ -1,5 +1,6 @@
 package Teste.Final.demo.CooperativeMagmentSystem.Attendance;
 
+//import T.CooperativeMagmentSystem.Meetings.Meeting;
 import Teste.Final.demo.CooperativeMagmentSystem.Meetings.Meeting;
 import Teste.Final.demo.CooperativeMagmentSystem.Members.Member;
 import jakarta.persistence.*;

@@ -1,5 +1,6 @@
 package Teste.Final.demo.CooperativeMagmentSystem.LoanApplication;
 
+
 import Teste.Final.demo.CooperativeMagmentSystem.LoanRepayment.LoanRepayment;
 import Teste.Final.demo.CooperativeMagmentSystem.Members.Member;
 import jakarta.persistence.*;

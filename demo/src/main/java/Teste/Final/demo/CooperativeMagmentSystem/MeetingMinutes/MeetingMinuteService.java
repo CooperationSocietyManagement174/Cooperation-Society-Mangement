@@ -1,6 +1,5 @@
 package Teste.Final.demo.CooperativeMagmentSystem.MeetingMinutes;
 
-import Teste.Final.demo.CooperativeMagmentSystem.Attendance.Attendance;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

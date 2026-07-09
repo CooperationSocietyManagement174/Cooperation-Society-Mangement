@@ -1,8 +1,6 @@
 package Teste.Final.demo.CooperativeMagmentSystem.Meetings;
 
-import Teste.Final.demo.CooperativeMagmentSystem.Members.MemberRepository;
 import lombok.RequiredArgsConstructor;
-import org.apache.tomcat.websocket.server.WsContextListener;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

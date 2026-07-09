@@ -1,10 +1,10 @@
 package Teste.Final.demo.CooperativeMagmentSystem.LoanApplication;
 
-import Teste.Final.demo.CooperativeMagmentSystem.Attendance.Attendance;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
+
 
 @Service
 @RequiredArgsConstructor

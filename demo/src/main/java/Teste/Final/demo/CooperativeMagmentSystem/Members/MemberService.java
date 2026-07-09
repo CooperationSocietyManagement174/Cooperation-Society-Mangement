@@ -1,11 +1,9 @@
 package Teste.Final.demo.CooperativeMagmentSystem.Members;
 
 import Teste.Final.demo.CooperativeMagmentSystem.Exception.DuplicateResourceException;
-import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
-import java.time.LocalDate;
 import java.util.List;
 
 @Service
